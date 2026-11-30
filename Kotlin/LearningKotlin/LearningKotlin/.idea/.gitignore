@@ -5,3 +5,7 @@
 /markdown.xml
 # Editor-based HTTP Client requests
 /httpRequests/
+/gradle.xml
+/kotlinc.xml
+/misc.xml
+/vcs.xml
