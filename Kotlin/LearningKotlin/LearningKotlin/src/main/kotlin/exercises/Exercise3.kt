@@ -54,11 +54,10 @@ fun main(){
             else -> "Invalid month"
         }
         val station = when (input) {
-            in 1..2 -> "Winter"
-            12 -> "Winter"
-            in 3..5 -> "Spring"
-            in 6..8 -> "Summer"
-            in 9..11 -> "Autumn"
+            12, 1, 2 -> "Winter"
+            3, 4, 5 -> "Spring"
+            6, 7, 8 -> "Summer"
+            9, 10, 11 -> "Autumn"
             else -> "Out of Range"
         }
 
